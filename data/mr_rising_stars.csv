@@ -16,8 +16,8 @@ COHR,Industrial,Electronics,98.4,22.0,13.5,84.9,33.9,53.2,-42.8,False,True,244.3
 AAON,Industrial,Building Materials,98.5,55.9,14.0,84.5,47.7,51.9,-46.9,False,True,78.44,6468361446.724548,False,2026-12-04
 WDC,Technology,Computers,92.2,11.5,8.1,84.1,26.3,49.5,-57.7,False,True,315.64,118151402110.41101,False,2026-12-04
 ECG,Industrial,Engineering&Construction,95.2,17.0,12.5,82.8,30.8,48.5,-47.7,False,True,88.4,4514071821.917725,False,2026-12-04
+IONQ,BamHI,純血量子計算 (Pure Quantum),91.7,22.9,9.2,82.6,31.2,54.0,-57.0,False,True,30.99,14344709851.094742,False,2026-12-04
 ONTO,Technology,Semiconductors,94.7,12.6,12.2,82.5,28.9,46.0,-50.1,False,True,188.83,9268593557.286087,False,2026-12-04
-IONQ,BamHI,純血量子計算 (Pure Quantum),91.7,22.9,9.2,82.5,31.2,54.0,-57.0,False,True,30.99,14344709851.094742,False,2026-12-04
 FLY,BamHI,太空概念股 (Space),98.2,55.8,15.8,82.3,48.3,52.6,-63.5,False,True,21.45,3684162920.4893074,False,2026-12-04
 MTZ,Industrial,Engineering&Construction,89.1,17.6,8.2,81.0,28.1,51.7,-58.6,False,True,181.06,14540013688.822998,False,2026-12-04
 FIX,Industrial,Engineering&Construction,95.5,15.2,14.6,80.9,31.0,48.7,-42.7,False,True,1183.17,41394273573.146484,False,2026-12-04
@@ -28,42 +28,42 @@ ACLS,BamHI,半導體設備 (Semiconductor Equipment),91.8,36.5,11.8,80.0,37.7,50
 MTSI,Technology,Semiconductors,92.8,21.6,13.3,79.5,32.5,48.4,-44.7,False,True,226.35,17380865127.374084,False,2026-12-04
 AEIS,BamHI,半導體設備 (Semiconductor Equipment),93.3,19.8,13.9,79.4,32.1,49.7,-43.0,False,True,221.64,8972428460.531754,False,2026-12-04
 VIAV,BamHI,光通訊 (Optical Communication),92.0,21.5,12.8,79.2,32.1,49.5,-44.1,False,True,30.95,7611289863.523689,False,2026-12-04
-RIOT,BamHI,算力租借平台 (AI Compute Infra),96.4,29.5,17.3,79.1,38.0,54.6,-35.1,False,True,18.63,6989676953.083086,False,2026-12-04
+RIOT,BamHI,算力租借平台 (AI Compute Infra),96.4,29.5,17.3,79.2,38.0,54.6,-35.1,False,True,18.63,6989676953.083086,False,2026-12-04
 COHU,BamHI,半導體設備 (Semiconductor Equipment),96.6,19.7,18.0,78.6,34.4,49.6,-40.0,False,True,44.33,2098957806.1276398,False,2026-12-04
 ALGM,Technology,Semiconductors,90.0,26.2,12.0,77.9,33.3,50.3,-56.0,False,True,30.66,5717579543.864899,False,2026-12-04
 RDW,BamHI,太空概念股 (Space),84.9,8.2,7.4,77.5,23.2,45.5,-73.5,False,True,6.86,1716504541.167883,False,2026-12-04
 ALAB,Technology,Semiconductors,87.1,12.9,10.0,77.1,26.6,43.8,-58.3,False,True,201.43,35206352087.10785,False,2026-12-04
 WULF,BamHI,算力租借平台 (AI Compute Infra),81.8,11.3,5.4,76.4,23.0,45.3,-61.9,False,True,11.03,5531783169.229283,False,2026-12-04
-FLEX,Industrial,Electronics,84.9,11.4,8.6,76.4,25.0,45.5,-54.4,False,True,73.98,27332711520.175385,False,2026-12-04
-AMKR,Technology,Semiconductors,81.3,10.5,5.1,76.1,22.5,44.2,-64.3,False,True,33.31,8254557735.905506,False,2026-12-04
+FLEX,Industrial,Electronics,85.0,11.4,8.6,76.4,25.0,45.5,-54.4,False,True,73.98,27332711520.175385,False,2026-12-04
+AMKR,Technology,Semiconductors,81.3,10.5,5.1,76.2,22.5,44.2,-64.3,False,True,33.31,8254557735.905506,False,2026-12-04
 FIP,BamHI,微電網與獨立能源島(Microgrids & Energy Islands),95.2,68.1,19.6,75.5,54.1,51.2,-43.2,False,True,3.55,419545160.71465564,False,2026-12-04
 FORM,BamHI,半導體設備 (Semiconductor Equipment),85.6,13.2,10.2,75.4,26.5,44.6,-50.1,False,True,79.83,6245527415.283188,False,2026-12-04
 RMBS,BamHI,存儲記憶體 (Storage),86.0,32.5,11.3,74.7,34.7,47.6,-54.5,False,True,77.62,8312790649.847908,False,2026-12-04
 KLAC,Technology,Semiconductors,87.2,21.0,12.6,74.6,30.9,47.7,-51.6,False,True,145.65,189776470705.09842,False,2026-12-04
-MP,Basic Materials,Mining,91.9,17.4,17.3,74.5,32.3,53.6,-45.4,False,True,39.66,7070107900.958466,True,2026-12-04
-FN,BamHI,光通訊 (Optical Communication),83.9,19.0,9.5,74.4,28.2,47.4,-56.7,False,True,323.13,11541401119.481934,False,2026-12-04
+MP,Basic Materials,Mining,91.9,17.4,17.3,74.6,32.3,53.6,-45.4,False,True,39.66,7070107900.958466,False,2026-12-04
+FN,BamHI,光通訊 (Optical Communication),84.0,19.0,9.5,74.4,28.2,47.4,-56.7,False,True,323.13,11541401119.481934,False,2026-12-04
 NRG,Utilities,Electric,95.8,30.3,22.5,73.3,40.3,53.6,-45.4,False,True,99.39,20874014891.013184,False,2026-12-04
-BWXT,Industrial,Machinery-Constr&Mining,89.5,25.5,17.2,72.4,35.0,58.0,-44.8,True,False,131.03,12005649451.062836,False,2026-12-04
+BWXT,Industrial,Machinery-Constr&Mining,89.6,25.5,17.2,72.4,35.0,58.0,-44.8,True,False,131.03,12005649451.062836,False,2026-12-04
 CAR,"Consumer, Non-cyclical",Commercial Services,93.9,79.0,21.9,72.0,59.2,72.9,-79.7,True,False,144.94,5121864151.893982,False,2026-12-04
 AKAM,Technology,Software,98.1,52.8,26.6,71.5,51.4,69.0,-32.5,True,False,108.82,15695018779.484749,False,2026-12-04
 RGTI,BamHI,純血量子計算 (Pure Quantum),79.0,12.7,7.7,71.3,24.0,52.4,-64.5,False,True,10.68,3659208782.530672,False,2026-12-04
 PRIM,BamHI,資料中心基建(Data_Center_Infra),88.0,34.9,16.7,71.3,38.2,51.1,-66.8,False,True,67.3,3535181804.9048767,False,2026-12-04
 CAMT,BamHI,半導體設備 (Semiconductor Equipment),78.3,11.6,8.8,69.5,23.8,44.0,-52.2,False,True,99.21,4635610918.411766,False,2026-12-04
-IPGP,Technology,Semiconductors,81.5,26.0,12.4,69.1,31.6,49.6,-55.9,False,True,67.84,2883752061.930542,False,2026-12-04
+IPGP,Technology,Semiconductors,81.5,26.0,12.4,69.2,31.7,49.6,-55.9,False,True,67.84,2883752061.930542,False,2026-12-04
 TTD,Communications,Advertising,91.6,64.7,23.1,68.5,53.5,57.5,-62.7,True,False,14.97,7079130641.9746685,False,2026-12-04
 SOLS,Basic Materials,Chemicals,97.4,84.5,29.4,68.0,65.0,66.9,-17.9,True,False,72.57,11408804544.263,False,2026-12-04
 GNRC,Industrial,Electrical Compo&Equip,97.5,90.7,29.6,67.9,67.6,61.2,-23.0,True,False,227.56,13423532599.90393,False,2026-12-04
 CHRW,Industrial,Transportation,90.6,42.9,23.5,67.1,44.7,62.0,-29.1,True,False,147.1,17055014333.551544,False,2026-12-04
 FTAI,Industrial,Aerospace/Defense,84.2,48.9,17.5,66.7,43.4,53.1,-41.7,False,True,179.14,18319140453.62448,False,2026-12-04
-AMRC,BamHI,電網工程設備 (Grid Infrastructure),94.6,53.4,28.0,66.6,51.5,52.3,-36.6,False,True,23.18,1231121688.7083054,False,2026-12-04
+AMRC,BamHI,電網工程設備 (Grid Infrastructure),94.7,53.4,28.0,66.6,51.5,52.3,-36.6,False,True,23.18,1231121688.7083054,False,2026-12-04
 MPWR,Technology,Semiconductors,92.6,76.6,27.0,65.6,60.0,51.5,-20.5,False,True,1339.74,65336439843.75,False,2026-12-04
 CW,Industrial,Aerospace/Defense,79.8,23.2,15.1,64.7,31.3,49.6,-40.5,False,True,471.38,17098018095.910645,False,2026-12-04
 VRT,Industrial,Machinery-Constr&Mining,79.3,17.3,15.0,64.3,28.8,47.2,-49.0,False,True,191.54,73754470453.09547,False,2026-12-04
 MDA,BamHI,太空概念股 (Space),92.3,69.8,28.6,63.7,57.8,63.0,-34.9,True,False,31.68,5137696034.451805,False,2026-12-04
-LSTR,Industrial,Transportation,82.1,34.1,19.9,62.2,38.0,56.3,-29.0,True,False,159.19,5366126718.467224,False,2026-12-04
+LSTR,Industrial,Transportation,82.1,34.1,19.9,62.3,38.0,56.3,-29.0,True,False,159.19,5366126718.467224,False,2026-12-04
 EME,Industrial,Engineering&Construction,87.3,30.4,25.2,62.1,39.7,51.2,-29.0,False,True,669.82,29326062239.948975,False,2026-12-04
 PWR,"Consumer, Non-cyclical",Commercial Services,96.9,61.5,37.1,59.8,58.8,56.8,-16.6,True,False,654.85,98670924724.60876,False,2026-12-04
-HWM,Industrial,Aerospace/Defense,89.0,49.8,30.1,58.9,49.8,57.7,-21.8,True,False,228.64,90921094190.8873,False,2026-12-04
+HWM,Industrial,Aerospace/Defense,89.1,49.8,30.1,58.9,49.8,57.7,-21.8,True,False,228.64,90921094190.8873,False,2026-12-04
 TKR,Industrial,Metal Fabricate/Hardware,83.5,36.3,24.7,58.9,41.1,53.8,-24.0,False,True,109.72,7531216981.669464,False,2026-12-04
 KEYS,Industrial,Electronics,86.5,30.8,27.7,58.8,40.7,48.0,-24.8,False,True,291.74,49566624340.82031,False,2026-12-04
 AMD,Technology,Semiconductors,86.1,30.7,28.1,58.0,40.7,45.6,-30.5,False,True,451.14,746666306847.3446,False,2026-12-04
@@ -76,14 +76,14 @@ AVGO,Technology,Semiconductors,80.0,28.3,26.3,53.8,37.8,45.9,-33.9,False,True,31
 LSCC,Technology,Semiconductors,98.8,91.7,45.4,53.5,74.6,67.3,-7.2,True,False,144.03,20484766101.114655,False,2026-12-04
 ODFL,Industrial,Transportation,75.5,51.3,22.4,53.1,44.6,56.6,-26.6,True,False,181.92,37482775683.8497,False,2026-12-04
 XPO,Industrial,Transportation,88.6,70.7,37.7,50.9,61.1,65.3,-12.1,True,False,200.72,23385665546.622772,False,2026-12-04
-CSCO,Communications,Telecommunications,89.8,54.6,39.1,50.7,55.4,62.5,-15.2,True,False,109.46,431540374611.2209,False,2026-12-04
+CSCO,Communications,Telecommunications,89.8,54.6,39.1,50.8,55.4,62.5,-15.2,True,False,109.46,431540374611.2209,False,2026-12-04
 KNX,Industrial,Transportation,76.7,35.1,26.1,50.6,39.8,53.1,-22.4,False,True,63.8,10385172475.811005,False,2026-12-04
 SNX,Industrial,Electronics,76.6,31.9,27.2,49.4,38.9,47.6,-20.1,False,True,230.91,18421425357.16397,False,2026-12-04
 PCG,Utilities,Electric,83.4,59.0,34.1,49.3,53.9,67.7,-23.0,True,False,14.57,32089400100.581795,False,2026-12-04
 ENTG,Technology,Semiconductors,96.7,81.5,48.1,48.6,71.2,56.3,-13.3,True,False,159.35,24348680932.617188,False,2026-12-04
 LAES,BamHI,純血量子計算 (Pure Quantum),99.9,97.6,51.9,48.1,79.8,78.8,-34.9,False,False,3.37,761824250.0494156,False,2026-12-04
 INGM,Industrial,Electronics,85.4,56.6,37.3,48.1,54.6,49.5,-13.9,False,True,27.06,6202611762.284918,False,2026-12-04
-LBTYA,Communications,Media,79.8,47.6,32.9,46.9,48.2,63.0,-19.0,True,False,10.56,3510056459.7971067,False,2026-12-04
+LBTYA,Communications,Media,79.9,47.6,32.9,47.0,48.2,63.0,-19.0,True,False,10.56,3510056459.7971067,False,2026-12-04
 DTM,Energy,Pipelines,79.6,40.0,33.1,46.5,45.1,58.0,-18.1,True,False,122.64,12511155839.174805,False,2026-12-04
 LBTYK,Communications,Media,82.8,50.9,36.8,46.0,51.6,65.5,-17.4,True,False,10.47,3480141156.348159,False,2026-12-04
 PENN,"Consumer, Cyclical",Entertainment,76.4,68.1,30.7,45.7,54.8,58.5,-15.8,True,False,18.58,2494435482.2772484,False,2026-12-04
