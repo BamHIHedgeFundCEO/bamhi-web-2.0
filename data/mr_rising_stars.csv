@@ -1,8 +1,8 @@
 ticker,sector,sub_industry,20R,60R,120R,Accel,Rank,RSI14,OffHigh,Entry_Momentum,Entry_Pullback,Price,MktCap,Is_New,as_of
-RCAT,BamHI,無人機 (Drones),97.8,1.4,1.1,96.7,20.5,47.7,-85.9,False,True,2.44,373214971.632267,True,2026-12-24
+RCAT,BamHI,無人機 (Drones),97.8,1.4,1.1,96.7,20.5,47.7,-85.9,False,True,2.44,373214971.632267,False,2026-12-24
 OSS,BamHI,AI 伺服器與硬體 (AI Computing Hardware),98.3,10.9,4.8,93.5,26.0,59.4,-69.8,True,False,6.03,150975798.603065,False,2026-12-24
 FLNC,BamHI,太陽能 (Solar),97.5,21.2,4.0,93.5,29.6,60.7,-80.0,True,False,6.45,924257224.7685146,False,2026-12-24
-CIFR,BamHI,算力租借平台 (AI Compute Infra),93.9,2.7,2.3,91.6,20.8,48.2,-76.4,False,True,6.89,3144355567.638684,True,2026-12-24
+CIFR,BamHI,算力租借平台 (AI Compute Infra),93.9,2.7,2.3,91.6,20.8,48.2,-76.4,False,True,6.89,3144355567.638684,False,2026-12-24
 QBTS,BamHI,純血量子計算 (Pure Quantum),95.9,5.9,5.2,90.7,23.6,48.1,-70.6,False,True,9.18,3488978391.726021,False,2026-12-24
 UAMY,BamHI,稀土與戰略金屬 (Rare Earths),93.2,9.5,4.2,89.0,24.1,56.7,-78.3,True,False,2.74,409162650.58411646,False,2026-12-24
 UUUU,BamHI,稀土與戰略金屬 (Rare Earths),95.5,8.5,7.3,88.2,25.4,60.0,-75.6,True,False,6.75,1787588581.5,False,2026-12-24
@@ -25,7 +25,7 @@ ICHR,BamHI,半導體設備 (Semiconductor Equipment),82.2,3.3,2.0,80.2,18.6,45.6
 AXON,Industrial,Miscellaneous Manufactur,95.4,54.4,15.3,80.1,47.0,65.1,-31.8,True,False,440.53,35873552517.954834,False,2026-12-24
 ALGM,Technology,Semiconductors,91.9,29.0,12.3,79.6,34.9,54.8,-52.7,False,True,32.95,6144626590.675507,False,2026-12-24
 LCID,"Consumer, Cyclical",Auto Manufacturers,84.2,11.7,6.2,78.0,24.0,48.6,-75.8,False,True,2.86,1133283052.2314239,False,2026-12-24
-ATOM,BamHI,半導體材料 (Semiconductor Materials),80.9,5.3,3.1,77.8,19.6,51.2,-80.3,False,True,2.38,93018505.99274063,True,2026-12-24
+ATOM,BamHI,半導體材料 (Semiconductor Materials),80.9,5.3,3.1,77.8,19.6,51.2,-80.3,False,True,2.38,93018505.99274063,False,2026-12-24
 SPIR,BamHI,太空概念股 (Space),84.1,13.4,6.4,77.6,24.8,52.2,-68.1,False,True,8.12,318801069.4269104,False,2026-12-24
 RKLB,Industrial,Aerospace/Defense,90.7,19.3,13.9,76.7,31.4,49.7,-62.4,False,True,56.44,37982548068.413376,False,2026-12-24
 KRMN,Industrial,Aerospace/Defense,95.6,80.1,18.9,76.7,58.7,55.5,-67.0,True,False,37.99,5034955789.373428,False,2026-12-24
