@@ -1,79 +1,78 @@
 ticker,sector,sub_industry,Rank,20R,60R,120R,RSI14,OffHigh,Pullback_Buy,Price,MktCap,Is_New,as_of
-CAN,BamHI,加密貨幣(Crypto),100.0,100.0,100.0,100.0,64.0,-30.3,False,1.77,52781709.1812253,False,2026-12-24
-RPD,BamHI,資安 (Cybersecurity),99.1,97.6,99.4,99.6,67.6,0.0,False,21.83,1496135810.2111359,False,2026-12-24
-BGIN,BamHI,加密貨幣(Crypto),98.9,94.6,99.9,99.9,62.0,-4.2,False,6.64,751222633.1347222,False,2026-12-24
-S,Technology,Software,98.7,98.7,98.1,99.2,72.7,0.0,False,34.57,11992906479.569458,False,2026-12-24
-ZS,Technology,Computers,97.8,94.2,98.0,99.5,63.9,-4.4,False,289.42,47502133452.07672,False,2026-12-24
-BAH,"Consumer, Non-cyclical",Commercial Services,97.4,92.1,98.8,98.7,66.5,-2.4,False,107.17,12710644497.292084,False,2026-12-24
-LSCC,Technology,Semiconductors,97.3,99.6,98.3,95.3,74.7,-2.5,False,185.4,26368642243.323273,False,2026-12-24
-RBLX,Technology,Software,97.0,98.1,99.5,94.0,73.2,-11.1,False,77.61,55546513375.11676,False,2026-12-24
-SAIL,Technology,Computers,96.8,92.4,96.9,98.8,62.9,-2.5,False,28.02,16120513204.581356,False,2026-12-24
-SMMT,"Consumer, Non-cyclical",Biotechnology,96.3,99.7,95.5,95.4,55.7,-22.2,True,22.61,18082662674.117157,False,2026-12-24
-WIMI,BamHI,純血量子計算 (Pure Quantum),96.1,99.9,99.8,90.6,69.4,-33.2,False,1.93,35483153.25566554,False,2026-12-24
-TENB,BamHI,資安 (Cybersecurity),96.0,93.1,98.9,94.6,62.6,-1.6,False,56.62,5917221502.633816,False,2026-12-24
-CHTR,Communications,Media,95.5,94.1,99.2,92.6,68.8,-25.7,False,184.47,21113370287.584625,False,2026-12-24
-ATEN,BamHI,資安 (Cybersecurity),95.4,99.0,99.2,89.8,76.7,-0.9,False,46.05,3682762207.08535,False,2026-12-24
-CHWY,Communications,Internet,95.0,96.0,98.2,91.3,63.5,-21.0,False,26.86,10551383714.823715,False,2026-12-24
-PANW,Communications,Internet,94.9,98.2,91.6,96.6,72.2,0.0,False,500.95,411279960021.97266,False,2026-12-24
-MRNA,"Consumer, Non-cyclical",Biotechnology,94.9,86.3,94.3,99.8,57.5,-6.7,True,250.86,101503218035.46104,False,2026-12-24
-RBRK,Technology,Computers,94.7,96.4,90.3,98.3,66.0,0.0,False,142.82,29874198220.87439,False,2026-12-24
-BIIB,"Consumer, Non-cyclical",Biotechnology,94.6,88.2,95.8,96.5,66.9,-1.2,False,304.43,45000909405.22235,False,2026-12-24
-U,Technology,Software,94.0,82.7,94.5,99.2,57.8,-1.2,True,53.49,23740398389.36175,False,2026-12-24
-BRBR,"Consumer, Non-cyclical",Pharmaceuticals,93.1,85.8,99.7,90.0,69.7,-41.2,False,17.72,2063366353.7650738,False,2026-12-24
-SHOP,BamHI,AI 應用軟體 (AI Apps),92.8,97.3,86.8,96.4,70.4,0.0,False,179.99,231561104006.95648,False,2026-12-24
-CLF,Basic Materials,Iron/Steel,92.4,91.6,89.4,95.7,65.4,-9.5,False,13.65,7788484568.239109,False,2026-12-24
-SN,"Consumer, Cyclical",Home Furnishings,92.1,71.2,96.6,98.1,54.5,-6.9,True,245.93,34654364408.86334,False,2026-12-24
-CDW,Communications,Internet,92.0,75.8,98.1,93.9,62.6,0.0,False,188.06,23471640978.66974,False,2026-12-24
-WEN,"Consumer, Cyclical",Retail,91.8,81.9,98.6,89.9,63.6,0.0,False,9.71,1856968556.5853376,False,2026-12-24
-DIS,Communications,Media,91.7,79.8,94.7,94.7,72.1,0.0,False,136.27,232753210155.85004,False,2026-12-24
-TLN,Utilities,Electric,91.5,93.8,97.5,84.4,70.3,0.0,False,439.32,19112753986.48242,False,2026-12-24
-CBOE,Financial,Diversified Finan Serv,91.3,72.6,96.3,95.8,56.6,-4.0,True,373.37,38953779332.525024,False,2026-12-24
-CCI,Financial,REITS,90.1,83.2,97.2,86.3,70.7,0.0,False,91.89,39097466197.51689,False,2026-12-24
-BMBL,BamHI,網路平台與新經濟 (Internet Platforms),90.0,52.1,99.7,99.4,73.1,-0.2,False,6.03,933793766.4605012,False,2026-12-24
-THC,"Consumer, Non-cyclical",Healthcare-Services,90.0,82.5,87.0,96.7,70.1,-0.2,False,310.7,24727992571.533203,False,2026-12-24
-BRZE,BamHI,AI 應用軟體 (AI Apps),89.8,51.4,99.6,99.3,70.4,-0.1,False,46.69,5356239944.117134,False,2026-12-24
-LBTYK,Communications,Media,89.8,90.7,97.0,82.2,79.3,-3.2,False,12.27,4078446274.3468437,False,2026-12-24
-CRL,"Consumer, Non-cyclical",Healthcare-Services,89.7,77.8,87.7,97.8,61.3,-4.2,False,360.28,17263704952.267,False,2026-12-24
-ZETA,BamHI,AI 應用軟體 (AI Apps),89.7,88.4,81.6,98.5,57.1,-4.3,True,37.25,9794720657.25,False,2026-12-24
-CSCO,Communications,Telecommunications,89.2,98.4,89.7,84.2,76.5,0.0,False,133.23,525252354710.36414,False,2026-12-24
-CVNA,"Consumer, Cyclical",Retail,89.0,90.2,93.5,84.0,63.3,-15.7,False,80.65,58286864637.02366,False,2026-12-24
-NDAQ,Financial,Diversified Finan Serv,88.8,76.4,91.0,92.8,65.0,-0.8,False,115.11,63881762606.33238,False,2026-12-24
-ADT,"Consumer, Non-cyclical",Commercial Services,88.7,53.5,99.1,96.0,79.2,0.0,False,10.0,7314551610.0,False,2026-12-24
-MSI,Communications,Telecommunications,88.4,69.6,93.0,93.2,68.4,0.0,False,568.7,94025413696.23657,False,2026-12-24
-ANET,Communications,Telecommunications,88.4,98.7,76.8,94.8,69.4,0.0,False,234.54,296318375168.58453,False,2026-12-24
-TKO,"Consumer, Cyclical",Entertainment,88.1,90.3,92.0,83.0,69.8,0.0,False,227.05,16447554669.62004,False,2026-12-24
-AMT,Financial,REITS,88.0,82.4,90.4,88.5,73.6,0.0,False,204.29,94742253537.30309,False,2026-12-24
-ARGX,BamHI,醫療生技 (Biotech & Pharma),87.7,89.4,85.7,88.9,66.0,-3.2,False,1157.28,72776482823.65454,False,2026-12-24
-IDXX,"Consumer, Non-cyclical",Healthcare-Products,87.5,61.4,97.3,90.8,65.1,0.0,False,732.14,57682577211.19568,False,2026-12-24
-MOD,BamHI,散熱與液冷 (Cooling),87.5,99.5,95.9,73.2,79.9,-17.7,False,252.48,13432475827.41594,False,2026-12-24
-SOLS,Basic Materials,Chemicals,86.8,85.6,93.1,81.1,57.6,-18.6,True,71.93,11308189579.737,False,2026-12-24
-ATI,Industrial,Aerospace/Defense,86.5,95.3,81.9,86.6,69.4,-3.2,False,224.32,30467748385.835144,False,2026-12-24
-V,Financial,Diversified Finan Serv,86.2,69.9,90.2,90.4,66.6,0.0,False,447.41,834106108319.9875,False,2026-12-24
-TAC,BamHI,電力公用事業 (Electric Utilities),86.1,91.1,93.8,75.8,71.3,0.0,False,15.59,4931117048.26355,False,2026-12-24
-MCK,"Consumer, Non-cyclical",Pharmaceuticals,85.8,55.3,93.2,93.8,61.1,-1.0,False,1092.86,126177968127.78027,False,2026-12-24
-LH,"Consumer, Non-cyclical",Healthcare-Services,85.5,62.0,89.5,93.3,59.5,-1.3,True,381.27,30959123107.910156,False,2026-12-24
-DPZ,"Consumer, Cyclical",Retail,85.3,69.4,92.1,86.5,71.2,-9.0,False,378.61,12454775280.28418,False,2026-12-24
-PCTY,"Consumer, Non-cyclical",Commercial Services,84.8,47.8,91.2,96.9,53.5,-4.9,True,179.18,9311045754.671448,False,2026-12-24
-VNT,Industrial,Electronics,84.8,33.9,97.5,97.5,56.6,-4.5,True,44.19,5868431817.626953,False,2026-12-24
-CCL,"Consumer, Cyclical",Leisure Time,84.2,79.0,90.5,80.5,57.8,-8.3,True,30.51,40730850305.55725,False,2026-12-24
-KNTK,BamHI,天然氣供應鏈 (Natural Gas & LNG),84.2,76.9,84.1,88.0,59.5,-1.3,True,59.14,4936634507.911697,False,2026-12-24
-RAL,Industrial,Electronics,83.9,93.7,79.1,83.7,65.8,0.0,False,80.6,8936949754.010132,False,2026-12-24
-MTW,BamHI,資料中心基建(Data_Center_Infra),83.7,72.4,73.4,99.7,57.9,-0.8,True,24.38,880288044.5778198,False,2026-12-24
-GM,"Consumer, Cyclical",Auto Manufacturers,83.6,79.9,83.5,85.5,63.5,-0.6,False,91.67,77328174061.82487,False,2026-12-24
-NUE,Basic Materials,Iron/Steel,83.5,83.0,81.5,85.8,61.7,-0.7,False,275.76,62030608446.24048,False,2026-12-24
-PRGO,"Consumer, Non-cyclical",Cosmetics/Personal Care,83.5,67.6,77.3,97.6,59.4,-0.5,True,16.78,2329095507.467682,False,2026-12-24
-GXO,Industrial,Transportation,83.4,72.6,94.9,77.4,61.7,-10.7,False,58.55,6617857992.915585,False,2026-12-24
-CELH,"Consumer, Non-cyclical",Beverages,82.9,89.6,91.3,71.2,53.9,-39.4,True,34.38,8614126171.04301,False,2026-12-24
-COKE,"Consumer, Non-cyclical",Beverages,82.8,63.7,84.5,90.7,61.2,0.0,False,226.66,15087463121.805725,False,2026-12-24
-LMT,Industrial,Aerospace/Defense,82.3,67.7,89.0,83.0,60.2,-5.9,False,624.79,144329383949.81445,False,2026-12-24
-TRGP,Energy,Pipelines,81.6,82.7,81.1,81.6,61.8,0.0,False,316.52,67882273963.10358,False,2026-12-24
-LOAR,Industrial,Aerospace/Defense,81.4,91.7,94.2,63.5,67.6,-1.5,False,80.1,7504606584.139687,False,2026-12-24
-ITT,Industrial,Miscellaneous Manufactur,81.3,74.9,76.5,89.3,62.4,-0.4,False,231.73,20670315618.896484,False,2026-12-24
-CPRT,"Consumer, Cyclical",Distribution/Wholesale,81.2,60.9,90.8,81.7,66.2,-17.8,False,34.14,29779039169.213257,False,2026-12-24
-HII,Industrial,Shipbuilding,80.7,76.9,86.6,76.7,64.4,-28.0,False,322.18,12695844122.181396,False,2026-12-24
-HAS,"Consumer, Cyclical",Toys/Games/Hobbies,80.5,34.6,88.7,95.3,40.1,-12.8,False,107.53,15039424024.4393,False,2026-12-24
-TFX,"Consumer, Non-cyclical",Healthcare-Products,80.4,36.8,95.0,87.6,55.0,-2.7,True,164.58,6527450408.001938,False,2026-12-24
-WTW,Financial,Insurance,80.3,52.4,88.9,85.7,60.6,-1.2,False,355.69,32800391785.217285,False,2026-12-24
-COR,"Consumer, Non-cyclical",Pharmaceuticals,80.3,59.4,86.6,84.3,61.0,-1.9,False,363.28,69161165156.16281,False,2026-12-24
-LNG,Energy,Pipelines,80.2,65.4,80.1,87.7,54.3,-4.5,True,314.6,64242552590.76178,False,2026-12-24
-FWONK,"Consumer, Cyclical",Entertainment,80.1,68.8,87.6,78.4,65.3,0.0,False,112.65,28678650972.861145,False,2026-12-24
+CAN,BamHI,加密貨幣(Crypto),100.0,100.0,100.0,100.0,67.7,-19.7,False,2.04,60833155.8624506,False,2026-12-28
+RPD,BamHI,資安 (Cybersecurity),98.9,96.8,99.4,99.3,65.8,-1.4,False,21.53,1475575132.0997772,False,2026-12-28
+S,Technology,Software,98.7,98.9,97.9,99.5,73.4,0.0,False,34.83,12083105534.583252,False,2026-12-28
+BGIN,BamHI,加密貨幣(Crypto),98.5,92.8,99.9,99.9,61.8,-4.5,False,6.62,748959916.472619,False,2026-12-28
+ZS,Technology,Computers,98.2,94.9,98.3,99.7,64.0,-4.3,False,289.85,47572707595.262146,False,2026-12-28
+BAH,"Consumer, Non-cyclical",Commercial Services,98.0,95.2,98.6,98.7,67.5,-1.7,False,107.92,12799596475.792084,False,2026-12-28
+RBLX,Technology,Software,97.5,98.8,99.6,94.7,74.1,-10.1,False,78.48,56169185953.64218,False,2026-12-28
+TENB,BamHI,資安 (Cybersecurity),97.1,95.6,99.1,95.9,65.0,0.0,False,57.96,6057261733.4004135,False,2026-12-28
+SAIL,Technology,Computers,97.0,93.8,96.4,99.2,62.9,-2.4,False,28.04,16132019901.162712,False,2026-12-28
+CHTR,Communications,Media,96.3,94.5,99.2,94.3,69.3,-25.3,False,185.51,21232401908.994186,False,2026-12-28
+LSCC,Technology,Semiconductors,96.3,99.6,97.4,93.5,69.5,-5.2,False,180.11,25616269292.817673,False,2026-12-28
+WIMI,BamHI,純血量子計算 (Pure Quantum),96.0,99.9,99.8,90.3,69.6,-32.9,False,1.94,35667005.81200123,False,2026-12-28
+SMMT,"Consumer, Non-cyclical",Biotechnology,95.8,99.7,95.2,94.5,52.9,-24.2,True,22.01,17602804018.231434,False,2026-12-28
+PANW,Communications,Internet,95.6,98.7,92.8,96.9,71.8,-0.2,False,500.11,410590297973.6328,False,2026-12-28
+QLYS,BamHI,資安 (Cybersecurity),95.4,92.9,94.7,97.5,60.2,-3.4,False,242.76,8474609636.396851,True,2026-12-28
+BIIB,"Consumer, Non-cyclical",Biotechnology,95.4,90.5,96.4,96.7,66.0,-1.5,False,303.62,44881175385.48157,False,2026-12-28
+RBRK,Technology,Computers,95.1,97.1,90.8,98.6,66.4,0.0,False,143.73,30064543918.573273,False,2026-12-28
+CHWY,Communications,Internet,94.5,97.3,98.6,89.1,59.4,-23.0,True,26.18,10284259962.661858,False,2026-12-28
+WEN,"Consumer, Cyclical",Retail,93.5,87.0,98.7,91.4,60.6,-1.0,False,9.61,1837844193.7319613,False,2026-12-28
+SN,"Consumer, Cyclical",Home Furnishings,93.3,75.8,97.0,98.4,56.2,-5.9,True,248.53,35020735171.51889,False,2026-12-28
+REGN,"Consumer, Non-cyclical",Biotechnology,93.2,75.5,98.0,97.3,62.5,-1.9,False,1040.0,107585773360.0,True,2026-12-28
+CBOE,Financial,Diversified Finan Serv,92.6,81.3,96.0,94.7,58.0,-3.4,True,375.5,39176003242.5,False,2026-12-28
+BRBR,"Consumer, Non-cyclical",Pharmaceuticals,92.5,80.8,99.7,91.1,62.5,-43.0,False,17.2,2002816266.038807,False,2026-12-28
+DIS,Communications,Media,92.4,81.2,95.9,94.6,68.8,-0.7,False,135.3,231096419292.89288,False,2026-12-28
+CRL,"Consumer, Non-cyclical",Healthcare-Services,92.3,81.1,92.6,97.6,61.8,-3.9,False,361.4,17317372281.33499,False,2026-12-28
+VSNT,Communications,Media,92.0,95.0,97.5,85.1,77.1,-4.7,False,43.37,5928361428.966465,True,2026-12-28
+CDW,Communications,Internet,91.9,77.4,97.2,94.0,63.1,0.0,False,188.68,23549022149.509216,False,2026-12-28
+TLN,Utilities,Electric,91.6,96.3,96.8,84.0,71.4,0.0,False,444.7,19346812777.470703,False,2026-12-28
+U,Technology,Software,91.5,80.6,89.3,99.1,58.4,-0.7,True,53.79,23873546663.44732,False,2026-12-28
+BMBL,BamHI,網路平台與新經濟 (Internet Platforms),91.4,58.2,99.7,99.7,69.6,-0.3,False,6.02,932245151.0263181,False,2026-12-28
+BRZE,BamHI,AI 應用軟體 (AI Apps),91.1,57.2,99.5,99.6,68.8,-0.2,False,46.65,5351651508.147629,False,2026-12-28
+CVLT,BamHI,AI 應用軟體 (AI Apps),91.0,89.7,93.2,89.3,66.0,0.0,False,187.38,7666201501.348511,True,2026-12-28
+THC,"Consumer, Non-cyclical",Healthcare-Services,90.8,84.1,88.2,96.6,70.2,-0.2,False,310.89,24743114485.839844,False,2026-12-28
+CCI,Financial,REITS,90.5,86.4,97.5,85.6,70.4,-0.1,False,91.83,39071938364.949326,False,2026-12-28
+CLF,Basic Materials,Iron/Steel,90.2,92.0,84.2,95.2,65.7,-9.2,False,13.7,7817013925.3695545,False,2026-12-28
+SHOP,BamHI,AI 應用軟體 (AI Apps),90.1,96.2,81.1,96.0,64.2,-2.7,False,175.07,225231418063.60864,False,2026-12-28
+MSI,Communications,Telecommunications,90.0,75.6,93.6,93.6,68.9,0.0,False,569.8,94207276993.76343,False,2026-12-28
+AMT,Financial,REITS,89.6,86.7,93.3,87.4,73.7,0.0,False,204.34,94765443130.34714,False,2026-12-28
+DPZ,"Consumer, Cyclical",Retail,89.6,80.1,94.8,89.0,72.2,-8.5,False,380.4,12513659501.618408,False,2026-12-28
+NDAQ,Financial,Diversified Finan Serv,89.5,76.9,91.7,93.7,62.7,-1.3,False,114.51,63548785802.53834,False,2026-12-28
+ADT,"Consumer, Non-cyclical",Commercial Services,89.5,56.6,99.0,96.3,73.4,-0.3,False,9.97,7292608150.4896,False,2026-12-28
+ARGX,BamHI,醫療生技 (Biotech & Pharma),89.2,91.3,89.2,88.1,64.5,-3.6,False,1152.58,72481228407.37183,False,2026-12-28
+LH,"Consumer, Non-cyclical",Healthcare-Services,88.7,70.6,92.5,94.1,61.0,-1.0,False,382.61,31067930810.546875,False,2026-12-28
+CVNA,"Consumer, Cyclical",Retail,88.7,90.1,93.1,83.6,61.1,-16.5,False,79.92,57759281177.07161,False,2026-12-28
+COKE,"Consumer, Non-cyclical",Beverages,88.6,78.2,90.4,92.0,65.3,0.0,False,232.42,15470873089.597137,False,2026-12-28
+TKO,"Consumer, Cyclical",Entertainment,88.3,91.9,94.4,80.5,67.4,-0.7,False,225.37,16325854506.757935,False,2026-12-28
+IDXX,"Consumer, Non-cyclical",Healthcare-Products,88.3,62.7,97.8,91.7,63.8,-0.3,False,730.1,57521850153.0072,False,2026-12-28
+SOLS,Basic Materials,Chemicals,87.3,88.4,92.9,81.2,57.3,-18.7,True,71.85,11295612409.315002,False,2026-12-28
+V,Financial,Diversified Finan Serv,87.0,73.5,90.6,90.2,66.3,-0.1,False,447.08,833490857726.0457,False,2026-12-28
+CSCO,Communications,Telecommunications,86.6,98.6,87.5,79.6,74.1,-0.8,False,132.2,521191637893.40295,False,2026-12-28
+ANET,Communications,Telecommunications,86.5,98.4,76.6,90.5,69.5,0.0,False,234.69,296507897085.62836,False,2026-12-28
+PRGO,"Consumer, Non-cyclical",Cosmetics/Personal Care,85.9,63.5,85.3,97.7,56.8,-1.7,True,16.58,2301335027.1702576,False,2026-12-28
+VNT,Industrial,Electronics,85.8,39.5,97.6,97.0,58.5,-3.7,True,44.58,5920224243.1640625,False,2026-12-28
+MOD,BamHI,散熱與液冷 (Cooling),85.7,99.7,95.6,68.8,80.2,-17.3,False,253.75,13500042771.25,False,2026-12-28
+PCTY,"Consumer, Non-cyclical",Commercial Services,85.5,54.1,89.6,97.2,56.1,-4.0,True,181.01,9405878638.667007,False,2026-12-28
+MCK,"Consumer, Non-cyclical",Pharmaceuticals,85.5,66.1,88.2,92.6,62.5,-0.5,False,1098.5,126829145404.0,False,2026-12-28
+GXO,Industrial,Transportation,85.4,76.9,94.1,80.9,62.7,-10.2,False,58.88,6655157826.968182,False,2026-12-28
+LOAR,Industrial,Aerospace/Defense,85.2,93.4,94.3,71.9,64.9,-2.3,False,79.45,7443707635.029373,False,2026-12-28
+ATI,Industrial,Aerospace/Defense,84.4,96.0,79.6,83.4,68.0,-3.8,False,223.07,30297970014.585144,False,2026-12-28
+NUE,Basic Materials,Iron/Steel,84.0,83.8,82.5,85.7,63.3,0.0,False,278.66,62682945186.59018,False,2026-12-28
+TAC,BamHI,電力公用事業 (Electric Utilities),83.6,93.6,93.4,68.8,68.6,-0.7,False,15.48,4896323855.209351,False,2026-12-28
+LMT,Industrial,Aerospace/Defense,83.5,71.3,90.1,82.9,59.6,-6.1,True,623.61,144056800166.54297,False,2026-12-28
+AREC,BamHI,稀土與戰略金屬 (Rare Earths),83.1,99.8,78.8,79.1,72.2,-51.4,False,2.09,223630895.78607917,True,2026-12-28
+HAS,"Consumer, Cyclical",Toys/Games/Hobbies,83.0,51.2,86.4,95.4,41.9,-12.1,False,108.33,15151314522.46605,False,2026-12-28
+RAL,Industrial,Electronics,82.7,96.1,76.4,82.3,66.4,0.0,False,81.03,8984628304.808105,False,2026-12-28
+CPRT,"Consumer, Cyclical",Distribution/Wholesale,82.4,66.8,90.5,82.1,64.5,-18.2,False,33.96,29622031663.819885,False,2026-12-28
+WAT,"Consumer, Non-cyclical",Healthcare-Products,82.4,77.0,75.5,91.9,58.3,-0.4,True,485.06,47674429388.08484,True,2026-12-28
+FWONK,"Consumer, Cyclical",Entertainment,82.3,74.7,88.6,79.7,64.7,-0.1,False,112.54,28650646808.916687,False,2026-12-28
+TMO,"Consumer, Non-cyclical",Healthcare-Products,82.0,80.0,70.2,94.9,61.1,-0.1,False,727.25,269457665003.0,True,2026-12-28
+CCL,"Consumer, Cyclical",Leisure Time,81.9,79.4,84.4,80.7,53.6,-10.1,True,29.92,39943200101.85242,False,2026-12-28
+VLTO,Industrial,Environmental Control,81.4,45.1,90.9,90.1,57.5,-2.0,True,117.88,28661557545.311035,True,2026-12-28
+PG,"Consumer, Non-cyclical",Cosmetics/Personal Care,81.1,62.2,88.4,83.2,59.2,-1.0,True,175.35,406423288271.67566,True,2026-12-28
+TSN,"Consumer, Non-cyclical",Food,80.5,66.2,93.9,74.1,62.1,-4.3,False,64.08,22124872883.567413,True,2026-12-28
+BDX,"Consumer, Non-cyclical",Pharmaceuticals,80.3,41.4,85.0,95.0,55.8,-3.2,True,213.05,57865735826.87683,True,2026-12-28
+WTRG,Utilities,Water,80.2,55.9,87.1,85.5,54.5,-2.8,True,46.69,13370896820.94236,True,2026-12-28
+ITT,Industrial,Miscellaneous Manufactur,80.0,74.7,75.6,87.1,59.9,-1.0,True,230.13,20527596435.546875,False,2026-12-28
+GM,"Consumer, Cyclical",Auto Manufacturers,80.0,80.4,76.8,83.0,61.3,-1.5,False,90.83,76619595635.67513,False,2026-12-28
